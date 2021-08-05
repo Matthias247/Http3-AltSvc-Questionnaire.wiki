@@ -55,14 +55,14 @@ Assuming a client has “Alt-Svc: h3” cached:
 |	|Chrome	|Firefox	|Safari	|Edge	|
 |---	|---	|---	|---	|---	|
 |The Alt-Svc cache entries are dropped in case the devices network source address changes - e.g. through a transition from wifi to mobile	|	|	|	|	|
-|The `persist` flag influences whether Alt-Svc information is cached	|	|	|	|	|
 |The max-age information that is retrieved from the service is used as it.	|	|	|	|	|
 |The max-age information that is retrieved from the service is bounded or ignored (to which value?)	|	|	|	|	|
 |Alt-Svc information is stored by authority only and ignores the IP addresses from which the Alt-Svc entry was received.	|	|	|	|	|
 |Alt-Svc information is stored by authority and host IP. HTTP/3 Alt-Svc information will only be used if the DNS query on the next connection attempt yields the same IP addrress.	|	|	|	|	|
 |"Alt-Svc: clear" will remove all Alt-Svc information for a given authority	|	|	|	|	|
 |Alt-Svc validity duration is impacted by the value of the `Age` cache header 	|	|	|	|	|
-|Alt-Svc cache content is persisted between application and device restarts	|	|	|	|	|
+|Alt-Svc cache content is persisted between client and device restarts	|	|	|	|	|
+|The `persist` flag influences whether Alt-Svc information is cached across client and device restarts	|	|	|	|	|
 |other (describe)	|	|	|	|	|
 
 ### Broken Alt-Svc
